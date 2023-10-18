@@ -28,8 +28,6 @@
 25. [Error Handling](#Error-Handling)
 26. [Validation Rules](#Validation-Rules)
 
-
-
 ## Introduction
 _Brief overview of the document's purpose, scope, and intended audience, as well as any prerequisites, assumptions, or dependencies_
 
