@@ -1,5 +1,11 @@
 # Document Template
 
+## Table of Contents
+1. [Introduction](#Introduction)
+2. [Product Description](#Product-Description)
+2. [Product Description](#Product-Description)
+2. [Product Description](#Product-Description)
+
 ## Introduction
 _Brief overview of the document's purpose, scope, and intended audience, as well as any prerequisites, assumptions, or dependencies_
 
@@ -15,18 +21,18 @@ _An outline of the key things the business requested; business case, vision, goa
 ## Access And Location
 _Explain the process for Authorising user access. Include information on the access requirements for different user groups and any necessary security features for each group_
 
-### How the application can be accessed
+#### How the application can be accessed
 1.
 2.
-### Details of authentication authorisation process
+#### Details of authentication authorisation process
 1.
 2.	
-### How to get access
+#### How to get access
 | col1 | col2| col3 |
 --- | --- | ---
 col1 text1 | col2 text1 | col3 text1|
 col1 text2 | col2 text2 | col3 text2|
-### App Location
+#### App Location
 * 
 *
 
