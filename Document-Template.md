@@ -1,4 +1,4 @@
-# Document Template
+# Document Name
 
 ## Contents
 1. [Introduction](#Introduction)
